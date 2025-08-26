@@ -50,7 +50,7 @@ This project provides a set of shell scripts to easily set up a **transparent Wi
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/AnoirELGUEDDAR/proxy-hotspot.git
+git clone https://github.com/Yassine-AitSimmou0/proxy-hotspot.git
 cd proxy-hotspot
 ```
 
@@ -150,3 +150,4 @@ sudo ./scripts/create_autostart.sh
 
 Anoir EL GUEDDAR  
 Contact via GitHub issues for questions or suggestions.
+
